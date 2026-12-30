@@ -30,6 +30,20 @@ ExerciseLoop(url: Bundle.main.url(forResource: "barbell-squat-male-480", withExt
 
 No controls, no sound. iOS 16 or later. [How it works, and why not a GIF](https://musclip.iedigital.fr/guides/swiftui-looping-animation.html?ref=github)
 
+## React Native (Expo)
+
+Install `expo-video`, copy [`ExerciseLoop.tsx`](examples/react-native/ExerciseLoop.tsx), then:
+
+```tsx
+<ExerciseLoop source={require('./assets/barbell-squat-male-480.mp4')} label="Barbell squat" />
+```
+
+[The full guide](https://musclip.iedigital.fr/guides/react-native-looping-animation.html?ref=github)
+
+## With an AI coding assistant
+
+Paste [this prompt](AI-PROMPT.md) into your assistant: it reads the JSON file and adds the five exercises to your project.
+
 ## License
 
 Ship these five exercises in your own apps and websites, free or paid. Do not resell the files or turn them into another pack. [Full text](LICENSE.md)
