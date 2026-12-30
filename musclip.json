@@ -1,0 +1,67 @@
+[
+  {
+    "id": "barbell-squat",
+    "name_en": "Barbell squat",
+    "name_fr": "Squat à la barre",
+    "muscle_en": "Thighs and glutes",
+    "muscle_fr": "Cuisses et fessiers",
+    "files": {
+      "male-mp4-480": "mp4-480/barbell-squat-male-480.mp4",
+      "male-webp-380": "webp-380/barbell-squat-male-380.webp",
+      "female-mp4-480": "mp4-480/barbell-squat-female-480.mp4",
+      "female-webp-380": "webp-380/barbell-squat-female-380.webp"
+    }
+  },
+  {
+    "id": "bench-press",
+    "name_en": "Bench press",
+    "name_fr": "Développé couché",
+    "muscle_en": "Chest",
+    "muscle_fr": "Pectoraux",
+    "files": {
+      "male-mp4-480": "mp4-480/bench-press-male-480.mp4",
+      "male-webp-380": "webp-380/bench-press-male-380.webp",
+      "female-mp4-480": "mp4-480/bench-press-female-480.mp4",
+      "female-webp-380": "webp-380/bench-press-female-380.webp"
+    }
+  },
+  {
+    "id": "pull-up",
+    "name_en": "Pull-up",
+    "name_fr": "Traction",
+    "muscle_en": "Back",
+    "muscle_fr": "Dos",
+    "files": {
+      "male-mp4-480": "mp4-480/pull-up-male-480.mp4",
+      "male-webp-380": "webp-380/pull-up-male-380.webp",
+      "female-mp4-480": "mp4-480/pull-up-female-480.mp4",
+      "female-webp-380": "webp-380/pull-up-female-380.webp"
+    }
+  },
+  {
+    "id": "romanian-deadlift",
+    "name_en": "Romanian deadlift",
+    "name_fr": "Soulevé de terre roumain à la barre",
+    "muscle_en": "Hamstrings and calves",
+    "muscle_fr": "Ischio-jambiers et mollets",
+    "files": {
+      "male-mp4-480": "mp4-480/romanian-deadlift-male-480.mp4",
+      "male-webp-380": "webp-380/romanian-deadlift-male-380.webp",
+      "female-mp4-480": "mp4-480/romanian-deadlift-female-480.mp4",
+      "female-webp-380": "webp-380/romanian-deadlift-female-380.webp"
+    }
+  },
+  {
+    "id": "reverse-lunge",
+    "name_en": "Reverse lunge",
+    "name_fr": "Fente arrière",
+    "muscle_en": "Thighs and glutes",
+    "muscle_fr": "Cuisses et fessiers",
+    "files": {
+      "male-mp4-480": "mp4-480/reverse-lunge-male-480.mp4",
+      "male-webp-380": "webp-380/reverse-lunge-male-380.webp",
+      "female-mp4-480": "mp4-480/reverse-lunge-female-480.mp4",
+      "female-webp-380": "webp-380/reverse-lunge-female-380.webp"
+    }
+  }
+]

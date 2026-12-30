@@ -1,0 +1,12 @@
+name: iOS example
+on:
+  push:
+    paths: ['examples/ios/**', '.github/workflows/ios.yml']
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: xcrun --sdk iphonesimulator swiftc -typecheck -target arm64-apple-ios16.0-simulator examples/ios/ExerciseLoop.swift

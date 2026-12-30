@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musclip samples</title>
+<style>
+  body { font: 18px/1.5 system-ui, sans-serif; margin: 32px auto; max-width: 720px; padding: 0 20px; background: #fff; color: #10292d }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 24px }
+  video { width: 100%; aspect-ratio: 1; display: block }
+</style>
+<h1>5 exercises, one JSON file</h1>
+<p><label>Model <select id="model"><option value="male">Male</option><option value="female">Female</option></select></label></p>
+<main></main>
+<script>
+  // Serve the repository root (python3 -m http.server), then open /examples/web/
+  const root = '../../', main = document.querySelector('main'), model = document.querySelector('#model');
+  fetch(root + 'musclip.json').then(r => r.json()).then(list => {
+    const draw = () => main.replaceChildren(...list.map(x => {
+      const card = document.createElement('div'), video = document.createElement('video');
+      Object.assign(video, { src: root + x.files[model.value + '-mp4-480'], muted: true, loop: true, autoplay: true, playsInline: true });
+      card.append(video, x.name_en);
+      return card;
+    }));
+    model.onchange = draw;
+    draw();
+  });
+</script>
+</html>
