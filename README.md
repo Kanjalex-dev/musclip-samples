@@ -28,7 +28,7 @@ ExerciseLoop(url: Bundle.main.url(forResource: "barbell-squat-male-480", withExt
     .aspectRatio(1, contentMode: .fit)
 ```
 
-No controls, no sound. iOS 16 or later.
+No controls, no sound. iOS 16 or later. [How it works, and why not a GIF](https://musclip.iedigital.fr/guides/swiftui-looping-animation.html?ref=github)
 
 ## License
 
