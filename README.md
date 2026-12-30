@@ -8,7 +8,7 @@ Five strength exercises as light, looping animations. Each one comes with a male
 
 - **MP4, 480 px**: 45 to 120 KB per loop
 - **Animated WebP, 380 px**: for places where a video tag is not allowed
-- 48 frames, 2.9 seconds, no sound, white background
+- 2.8-second loop, 24 frames per second, no sound, white background
 - `musclip.json` lists every exercise: name in English and French, muscle, file paths
 
 ## Web
