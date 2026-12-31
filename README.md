@@ -37,6 +37,18 @@ For a real app, copy the file into your project instead of loading it from GitHu
 
 Five categories of 50: Essential, Home, Dumbbells, Machines and cables, Barbell and advanced. The 50 Essential exercises have images today. The other 200 are data only for now: no image, and an empty `images` field. The `animation` field says what exists: `available`, `in production` or `planned`.
 
+### What is coming
+
+| Pack of 50 | Animations |
+|---|---|
+| Essential | Available |
+| Home | Next, almost ready |
+| Dumbbells | By the end of February 2027 |
+| Machines and cables | By the end of February 2027 |
+| Barbell and advanced | By the end of February 2027 |
+
+Packs come out one after the other, each as soon as it is finished and checked. Images are added here when a pack is released.
+
 Muscles and levels are a practical guide written for app filters, not medical or coaching advice. Spotted a mistake? Open an issue.
 
 ## The free animations
@@ -78,6 +90,16 @@ Install `expo-video`, copy [`ExerciseLoop.tsx`](examples/react-native/ExerciseLo
 ```
 
 [The full guide](https://musclip.iedigital.fr/guides/react-native-looping-animation.html?ref=github)
+
+## Flutter
+
+Run `flutter pub add video_player`, copy [`exercise_loop.dart`](examples/flutter/exercise_loop.dart), declare your MP4 folder in `pubspec.yaml`, then:
+
+```dart
+const ExerciseLoop(asset: 'assets/exercises/barbell-squat-male-480.mp4', label: 'Barbell squat')
+```
+
+[The full guide](https://musclip.iedigital.fr/guides/flutter-looping-animation.html?ref=github)
 
 ## With an AI coding assistant
 
