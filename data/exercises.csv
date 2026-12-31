@@ -1,0 +1,251 @@
+id,name_en,name_fr,primary_muscles,secondary_muscles,equipment,level,category,animation
+bench-press,Bench press,Développé couché,Chest,"Front delts, Triceps",Barbell,Beginner,Essential,available
+incline-barbell-press,Incline barbell press,Développé incliné à la barre,"Chest, Front delts",Triceps,Barbell,Intermediate,Essential,available
+dumbbell-bench-press,Dumbbell bench press,Développé couché haltères,Chest,"Front delts, Triceps",Dumbbells,Beginner,Essential,available
+dumbbell-floor-press,Dumbbell floor press,Développé haltères au sol,"Chest, Triceps",Front delts,Dumbbells,Beginner,Essential,available
+machine-chest-press,Machine chest press,Développé assis à la machine,Chest,"Front delts, Triceps",Machine,Beginner,Essential,available
+standing-cable-fly,Standing cable fly,Écarté à la poulie,Chest,Front delts,Cable,Beginner,Essential,available
+pec-deck,Pec deck,Pec deck,Chest,Front delts,Machine,Beginner,Essential,available
+incline-push-up,Incline push-up,Pompes mains surélevées,Chest,"Front delts, Triceps, Abs",Bodyweight,Beginner,Essential,available
+decline-push-up,Decline push-up,Pompes pieds surélevés,"Chest, Front delts","Triceps, Abs",Bodyweight,Intermediate,Essential,available
+pull-up,Pull-up,Traction,Lats,"Biceps, Upper back, Forearms",Pull-up bar,Intermediate,Essential,available
+close-grip-lat-pulldown,Close-grip lat pulldown,Tirage vertical prise serrée,Lats,"Biceps, Upper back",Cable,Beginner,Essential,available
+straight-arm-pulldown,Straight-arm pulldown,Pull-over à la poulie haute,Lats,"Triceps, Upper back",Cable,Beginner,Essential,available
+single-arm-cable-row,Single-arm cable row,Rowing un bras à la poulie,"Lats, Upper back","Biceps, Rear delts",Cable,Beginner,Essential,available
+chest-supported-dumbbell-row,Chest-supported dumbbell row,Rowing haltères buste appuyé,"Upper back, Lats","Rear delts, Biceps",Dumbbells,Beginner,Essential,available
+chest-supported-machine-row,Chest-supported machine row,Rowing machine buste appuyé,"Upper back, Lats","Rear delts, Biceps",Machine,Beginner,Essential,available
+pendlay-row,Pendlay row,Rowing Pendlay,"Upper back, Lats","Lower back, Biceps, Rear delts",Barbell,Advanced,Essential,available
+banded-face-pull,Banded face pull,Face pull à l'élastique,"Rear delts, Upper back","Rotator cuff, Traps",Resistance band,Beginner,Essential,available
+smith-shoulder-press,Smith shoulder press,Développé épaules Smith,Front delts,"Side delts, Triceps",Smith machine,Beginner,Essential,available
+machine-shoulder-press,Machine shoulder press,Développé épaules à la machine,Front delts,"Side delts, Triceps",Machine,Beginner,Essential,available
+landmine-press,Landmine press,Développé landmine,"Front delts, Chest","Triceps, Abs",Landmine,Beginner,Essential,available
+dumbbell-lateral-raise,Dumbbell lateral raise,Élévation latérale haltères,Side delts,Traps,Dumbbells,Beginner,Essential,available
+cable-lateral-raise,Cable lateral raise,Élévation latérale à la poulie,Side delts,Traps,Cable,Beginner,Essential,available
+cable-reverse-fly,Cable reverse fly,Oiseau à la poulie,Rear delts,Upper back,Cable,Beginner,Essential,available
+dumbbell-curl,Dumbbell curl,Curl haltères,Biceps,"Brachialis, Forearms",Dumbbells,Beginner,Essential,available
+hammer-curl,Hammer curl,Curl marteau,"Brachialis, Biceps",Forearms,Dumbbells,Beginner,Essential,available
+cable-curl,Cable curl,Curl à la poulie basse,Biceps,"Brachialis, Forearms",Cable,Beginner,Essential,available
+single-arm-triceps-pushdown,Single-arm triceps pushdown,Triceps un bras à la poulie,Triceps,,Cable,Beginner,Essential,available
+overhead-cable-triceps-extension,Overhead cable triceps extension,Triceps à la poulie au-dessus de la tête,Triceps,,Cable,Beginner,Essential,available
+close-grip-bench-press,Close-grip bench press,Développé couché prise serrée,"Triceps, Chest",Front delts,Barbell,Intermediate,Essential,available
+weighted-dip,Weighted dip,Dips lestés,"Chest, Triceps",Front delts,Bodyweight,Advanced,Essential,available
+barbell-squat,Barbell squat,Squat à la barre,"Quads, Glutes","Adductors, Lower back, Hamstrings",Barbell,Intermediate,Essential,available
+dumbbell-sumo-squat,Dumbbell sumo squat,Squat sumo haltère,"Glutes, Adductors",Quads,Dumbbells,Beginner,Essential,available
+leg-press,Leg press,Presse à cuisses,"Quads, Glutes",Adductors,Machine,Beginner,Essential,available
+single-leg-press,Single-leg press,Presse à une jambe,"Quads, Glutes",Adductors,Machine,Beginner,Essential,available
+leg-extension,Leg extension,Leg extension,Quads,,Machine,Beginner,Essential,available
+reverse-lunge,Reverse lunge,Fente arrière,"Glutes, Quads","Hamstrings, Adductors",Dumbbells,Beginner,Essential,available
+walking-lunge,Walking lunge,Fentes marchées,"Glutes, Quads","Hamstrings, Adductors",Dumbbells,Intermediate,Essential,available
+step-up,Step-up,Montée sur banc,"Glutes, Quads",Hamstrings,Dumbbells,Beginner,Essential,available
+smith-hip-thrust,Smith hip thrust,Hip thrust à la Smith,Glutes,Hamstrings,Smith machine,Beginner,Essential,available
+machine-hip-extension,Machine hip extension,Extension de hanche à la machine,Glutes,Hamstrings,Machine,Beginner,Essential,available
+machine-hip-abduction,Machine hip abduction,Abduction à la machine,Abductors,Glutes,Machine,Beginner,Essential,available
+romanian-deadlift,Romanian deadlift,Soulevé de terre roumain à la barre,"Hamstrings, Glutes",Lower back,Barbell,Intermediate,Essential,available
+dumbbell-romanian-deadlift,Dumbbell Romanian deadlift,Soulevé de terre roumain haltères,"Hamstrings, Glutes",Lower back,Dumbbells,Beginner,Essential,available
+leg-curl,Leg curl,Leg curl,Hamstrings,Calves,Machine,Beginner,Essential,available
+standing-dumbbell-calf-raise,Standing dumbbell calf raise,Mollets debout haltères,Calves,,Dumbbells,Beginner,Essential,available
+kneeling-cable-crunch,Kneeling cable crunch,Crunch à la poulie,Abs,Obliques,Cable,Beginner,Essential,available
+crunch,Crunch,Crunch au sol,Abs,,Bodyweight,Beginner,Essential,available
+hanging-leg-raise,Hanging leg raise,Relevé de jambes suspendu,"Abs, Hip flexors","Obliques, Forearms",Pull-up bar,Intermediate,Essential,available
+russian-twist,Russian twist,Rotations russes,Obliques,Abs,Weight plate,Beginner,Essential,available
+pallof-press,Pallof press,Pallof press,"Obliques, Abs",,Cable,Beginner,Essential,available
+step-calf-raise,Step calf raise,Mollets sur une marche,Calves,,Bodyweight,Beginner,Home,in production
+single-leg-calf-raise,Single-leg calf raise,Mollets sur une jambe,Calves,,Bodyweight,Beginner,Home,in production
+band-assisted-nordic-curl,Band-assisted Nordic curl,Nordic curl avec élastique,Hamstrings,Glutes,Resistance band,Intermediate,Home,in production
+dragon-flag,Dragon flag,Dragon flag,Abs,"Obliques, Hip flexors",Bench,Advanced,Home,in production
+banded-overhead-triceps-extension,Banded overhead triceps extension,Extension triceps à l'élastique,Triceps,,Resistance band,Beginner,Home,in production
+banded-pallof-press,Banded Pallof press,Pallof press à l'élastique,"Obliques, Abs",,Resistance band,Beginner,Home,in production
+banded-romanian-deadlift,Banded Romanian deadlift,Soulevé de terre roumain à l'élastique,"Hamstrings, Glutes",Lower back,Resistance band,Beginner,Home,in production
+banded-pulldown,Banded pulldown,Tirage vertical à l'élastique,Lats,"Biceps, Upper back",Resistance band,Beginner,Home,in production
+banded-chest-fly,Banded chest fly,Écarté à l'élastique,Chest,Front delts,Resistance band,Beginner,Home,in production
+donkey-kick,Donkey kick,Donkey kick,Glutes,Hamstrings,Bodyweight,Beginner,Home,in production
+bodyweight-triceps-extension,Bodyweight triceps extension,Extension triceps au sol,Triceps,Abs,Bodyweight,Intermediate,Home,in production
+seated-banded-abduction,Seated banded abduction,Abduction assise à l'élastique,Abductors,Glutes,Resistance band,Beginner,Home,in production
+banded-clamshell,Banded clamshell,Clamshell à l'élastique,"Abductors, Glutes",,Resistance band,Beginner,Home,in production
+fire-hydrant,Fire hydrant,Fire hydrant,"Abductors, Glutes",,Bodyweight,Beginner,Home,in production
+frog-pump,Frog pump,Frog pump,Glutes,Adductors,Bodyweight,Beginner,Home,in production
+chair-squat,Chair squat,Assis-debout,"Quads, Glutes",,Chair,Beginner,Home,in production
+jump-lunge,Jump lunge,Fente sautée,"Quads, Glutes","Hamstrings, Calves",Bodyweight,Intermediate,Home,in production
+copenhagen-plank,Copenhagen plank,Copenhagen plank,Adductors,Obliques,Bench,Advanced,Home,in production
+plank-shoulder-tap,Plank shoulder tap,"Planche, toucher d'épaule","Abs, Obliques",Front delts,Bodyweight,Beginner,Home,in production
+floor-ytw-raise,Floor YTW raise,YTW au sol,"Upper back, Rear delts","Traps, Rotator cuff",Bodyweight,Beginner,Home,in production
+superman-pull,Superman pull,Tirage superman,"Upper back, Lower back","Lats, Rear delts",Bodyweight,Beginner,Home,in production
+floor-swimmer,Floor swimmer,Nageur au sol,"Upper back, Lower back","Rear delts, Glutes",Bodyweight,Beginner,Home,in production
+wall-push-up,Wall push-up,Pompe murale,Chest,"Front delts, Triceps",Bodyweight,Beginner,Home,in production
+negative-pull-up,Negative pull-up,Traction négative,Lats,"Biceps, Upper back",Pull-up bar,Beginner,Home,in production
+table-inverted-row,Table inverted row,Rowing inversé sous une table,"Upper back, Lats","Biceps, Rear delts",Table,Beginner,Home,in production
+standing-banded-crunch,Standing banded crunch,Crunch debout à l'élastique,Abs,Obliques,Resistance band,Beginner,Home,in production
+banded-lateral-walk,Banded lateral walk,Marche latérale à l'élastique,Abductors,Glutes,Resistance band,Beginner,Home,in production
+banded-external-rotation,Banded external rotation,Rotation externe à l'élastique,Rotator cuff,Rear delts,Resistance band,Beginner,Home,in production
+bodyweight-good-morning,Bodyweight good morning,Good morning sans charge,"Hamstrings, Glutes",Lower back,Bodyweight,Beginner,Home,in production
+banded-leg-extension,Banded leg extension,Leg extension à l'élastique,Quads,,Resistance band,Beginner,Home,in production
+bird-dog,Bird dog,Bird dog,"Lower back, Abs",Glutes,Bodyweight,Beginner,Home,in production
+sliding-leg-curl,Sliding leg curl,Leg curl glissé,Hamstrings,Glutes,Sliders,Intermediate,Home,in production
+hamstring-bridge,Hamstring bridge,Pont ischio-jambiers,"Hamstrings, Glutes",,Bodyweight,Beginner,Home,in production
+band-pull-apart,Band pull-apart,Écarté arrière à l'élastique,"Rear delts, Upper back",Traps,Resistance band,Beginner,Home,in production
+banded-push-up,Banded push-up,Pompe avec élastique,Chest,"Front delts, Triceps, Abs",Resistance band,Intermediate,Home,in production
+unweighted-lateral-raise,Unweighted lateral raise,Élévation latérale sans charge,Side delts,,Bodyweight,Beginner,Home,in production
+self-resisted-curl,Self-resisted curl,Curl en auto-résistance,Biceps,Brachialis,Bodyweight,Beginner,Home,in production
+towel-pulldown,Towel pulldown,Tirage vertical à la serviette,Lats,Upper back,Towel and door,Beginner,Home,in production
+push-up,Push-up,Pompe,Chest,"Front delts, Triceps, Abs",Bodyweight,Beginner,Home,in production
+bodyweight-squat,Bodyweight squat,Squat sans charge,"Quads, Glutes",Adductors,Bodyweight,Beginner,Home,in production
+split-squat,Split squat,Fente sans charge,"Quads, Glutes","Hamstrings, Adductors",Bodyweight,Beginner,Home,in production
+glute-bridge,Glute bridge,Pont fessier,Glutes,Hamstrings,Bodyweight,Beginner,Home,in production
+forearm-plank,Forearm plank,Planche sur les avant-bras,Abs,Obliques,Bodyweight,Beginner,Home,in production
+mountain-climber,Mountain climber,Mountain climber,"Abs, Hip flexors","Front delts, Obliques",Bodyweight,Beginner,Home,in production
+bench-dip,Bench dip,Dips sur banc,Triceps,"Chest, Front delts",Bench,Beginner,Home,in production
+superman,Superman,Superman,"Lower back, Glutes",Hamstrings,Bodyweight,Beginner,Home,in production
+bicycle-crunch,Bicycle crunch,Crunch bicyclette,"Obliques, Abs",Hip flexors,Bodyweight,Beginner,Home,in production
+jumping-jack,Jumping jack,Jumping jack,Cardio,"Calves, Side delts",Bodyweight,Beginner,Home,in production
+knee-push-up,Knee push-up,Pompe sur les genoux,Chest,"Front delts, Triceps, Abs",Bodyweight,Beginner,Home,in production
+diamond-push-up,Diamond push-up,Pompe diamant,"Triceps, Chest","Front delts, Abs",Bodyweight,Intermediate,Home,in production
+incline-dumbbell-press,Incline dumbbell press,Développé incliné haltères,"Chest, Front delts",Triceps,Dumbbells,Beginner,Dumbbells,in production
+decline-dumbbell-press,Decline dumbbell press,Développé décliné haltères,Chest,"Triceps, Front delts",Dumbbells,Intermediate,Dumbbells,in production
+neutral-grip-dumbbell-press,Neutral-grip dumbbell press,Développé couché prise neutre,"Chest, Triceps",Front delts,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-fly,Dumbbell fly,Écarté couché haltères,Chest,Front delts,Dumbbells,Beginner,Dumbbells,in production
+incline-dumbbell-fly,Incline dumbbell fly,Écarté incliné haltères,Chest,Front delts,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-pullover,Dumbbell pullover,Pull-over haltère,"Lats, Chest",Triceps,Dumbbells,Intermediate,Dumbbells,in production
+seated-dumbbell-shoulder-press,Seated dumbbell shoulder press,Développé épaules assis haltères,Front delts,"Side delts, Triceps",Dumbbells,Beginner,Dumbbells,in production
+standing-dumbbell-press,Standing dumbbell press,Développé épaules debout haltères,Front delts,"Side delts, Triceps, Abs",Dumbbells,Intermediate,Dumbbells,in production
+single-arm-dumbbell-press,Single-arm dumbbell press,Développé épaule à un bras,Front delts,"Side delts, Triceps, Obliques",Dumbbells,Intermediate,Dumbbells,in production
+arnold-press,Arnold press,Développé Arnold,Front delts,"Side delts, Triceps",Dumbbells,Intermediate,Dumbbells,in production
+dumbbell-front-raise,Dumbbell front raise,Élévation frontale haltères,Front delts,Side delts,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-rear-delt-fly,Dumbbell rear delt fly,Oiseau haltères,Rear delts,Upper back,Dumbbells,Beginner,Dumbbells,in production
+incline-dumbbell-y-raise,Incline dumbbell Y raise,Élévation en Y sur banc incliné,"Traps, Upper back","Rear delts, Side delts",Dumbbells,Intermediate,Dumbbells,in production
+dumbbell-upright-row,Dumbbell upright row,Tirage menton haltères,"Side delts, Traps",Biceps,Dumbbells,Intermediate,Dumbbells,in production
+side-lying-dumbbell-external-rotation,Side-lying dumbbell external rotation,Rotation externe couchée haltère,Rotator cuff,Rear delts,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-shrug,Dumbbell shrug,Shrug haltères,Traps,Forearms,Dumbbells,Beginner,Dumbbells,in production
+single-arm-dumbbell-row,Single-arm dumbbell row,Rowing haltère à un bras,"Lats, Upper back","Biceps, Rear delts",Dumbbells,Beginner,Dumbbells,in production
+bent-over-dumbbell-row,Bent-over dumbbell row,Rowing penché deux haltères,"Upper back, Lats","Biceps, Rear delts, Lower back",Dumbbells,Intermediate,Dumbbells,in production
+renegade-row,Renegade row,Rowing renegade,"Upper back, Lats","Abs, Obliques, Biceps",Dumbbells,Advanced,Dumbbells,in production
+incline-dumbbell-curl,Incline dumbbell curl,Curl incliné haltères,Biceps,Brachialis,Dumbbells,Beginner,Dumbbells,in production
+concentration-curl,Concentration curl,Curl concentré,Biceps,Brachialis,Dumbbells,Beginner,Dumbbells,in production
+spider-curl,Spider curl,Curl araignée,Biceps,Brachialis,Dumbbells,Beginner,Dumbbells,in production
+zottman-curl,Zottman curl,Curl Zottman,"Biceps, Brachialis",Forearms,Dumbbells,Intermediate,Dumbbells,in production
+cross-body-hammer-curl,Cross-body hammer curl,Curl marteau croisé,"Brachialis, Biceps",Forearms,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-preacher-curl,Dumbbell preacher curl,Curl au pupitre haltère,Biceps,Brachialis,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-reverse-curl,Dumbbell reverse curl,Curl inversé haltères,"Brachialis, Forearms",Biceps,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-wrist-curl,Dumbbell wrist curl,Flexion des poignets haltères,Forearms,,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-wrist-extension,Dumbbell wrist extension,Extension des poignets haltères,Forearms,,Dumbbells,Beginner,Dumbbells,in production
+seated-dumbbell-triceps-extension,Seated dumbbell triceps extension,Extension triceps assis haltère,Triceps,,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-skull-crusher,Dumbbell skull crusher,Barre front haltères,Triceps,,Dumbbells,Intermediate,Dumbbells,in production
+single-arm-dumbbell-triceps-extension,Single-arm dumbbell triceps extension,Extension triceps à un bras haltère,Triceps,,Dumbbells,Beginner,Dumbbells,in production
+triceps-kickback,Triceps kickback,Kickback triceps,Triceps,,Dumbbells,Beginner,Dumbbells,in production
+goblet-squat,Goblet squat,Goblet squat,"Quads, Glutes","Adductors, Abs",Dumbbells,Beginner,Dumbbells,in production
+dumbbell-squat,Dumbbell squat,Squat haltères,"Quads, Glutes",Adductors,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-thruster,Dumbbell thruster,Thruster haltères,"Quads, Front delts","Glutes, Triceps",Dumbbells,Intermediate,Dumbbells,in production
+dumbbell-bulgarian-split-squat,Dumbbell Bulgarian split squat,Squat bulgare haltères,"Glutes, Quads","Hamstrings, Adductors",Dumbbells,Intermediate,Dumbbells,in production
+dumbbell-split-squat,Dumbbell split squat,Fente statique haltères,"Quads, Glutes","Hamstrings, Adductors",Dumbbells,Beginner,Dumbbells,in production
+dumbbell-lateral-lunge,Dumbbell lateral lunge,Fente latérale haltère,"Adductors, Glutes",Quads,Dumbbells,Intermediate,Dumbbells,in production
+curtsy-lunge,Curtsy lunge,Fente croisée,"Glutes, Quads","Abductors, Adductors",Dumbbells,Intermediate,Dumbbells,in production
+dumbbell-step-up,Dumbbell step-up,Montée sur banc haltères,"Glutes, Quads",Hamstrings,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-deadlift,Dumbbell deadlift,Soulevé de terre haltères,"Glutes, Hamstrings","Lower back, Quads",Dumbbells,Beginner,Dumbbells,in production
+single-leg-dumbbell-rdl,Single-leg dumbbell RDL,Soulevé de terre roumain à une jambe,"Hamstrings, Glutes",Lower back,Dumbbells,Intermediate,Dumbbells,in production
+b-stance-dumbbell-rdl,B-stance dumbbell RDL,Soulevé de terre roumain appui décalé,"Hamstrings, Glutes",Lower back,Dumbbells,Intermediate,Dumbbells,in production
+dumbbell-hip-thrust,Dumbbell hip thrust,Hip thrust haltère,Glutes,Hamstrings,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-glute-bridge,Dumbbell glute bridge,Pont fessier haltère,Glutes,Hamstrings,Dumbbells,Beginner,Dumbbells,in production
+kettlebell-swing,Kettlebell swing,Swing kettlebell,"Glutes, Hamstrings","Lower back, Abs",Kettlebell,Intermediate,Dumbbells,in production
+seated-dumbbell-calf-raise,Seated dumbbell calf raise,Mollets assis haltères,Calves,,Dumbbells,Beginner,Dumbbells,in production
+dumbbell-side-bend,Dumbbell side bend,Flexion latérale haltère,Obliques,,Dumbbells,Beginner,Dumbbells,in production
+farmers-walk,Farmer's walk,Marche du fermier,"Forearms, Traps",Abs,Dumbbells,Beginner,Dumbbells,in production
+suitcase-carry,Suitcase carry,Marche valise,"Obliques, Forearms",Traps,Dumbbells,Beginner,Dumbbells,in production
+smith-machine-bench-press,Smith machine bench press,Développé couché à la Smith,Chest,"Front delts, Triceps",Smith machine,Beginner,Machines and cables,in production
+smith-machine-incline-press,Smith machine incline press,Développé incliné à la Smith,"Chest, Front delts",Triceps,Smith machine,Beginner,Machines and cables,in production
+smith-close-grip-bench-press,Smith close-grip bench press,Développé couché prise serrée à la Smith,"Triceps, Chest",Front delts,Smith machine,Beginner,Machines and cables,in production
+hack-squat,Hack squat,Hack squat,Quads,Glutes,Machine,Beginner,Machines and cables,in production
+pendulum-squat,Pendulum squat,Squat pendulum,Quads,Glutes,Machine,Intermediate,Machines and cables,in production
+smith-machine-squat,Smith machine squat,Squat à la Smith,"Quads, Glutes",Adductors,Smith machine,Beginner,Machines and cables,in production
+smith-machine-split-squat,Smith machine split squat,Fente statique à la Smith,"Quads, Glutes","Hamstrings, Adductors",Smith machine,Beginner,Machines and cables,in production
+sissy-squat,Sissy squat,Sissy squat,Quads,Hip flexors,Machine,Advanced,Machines and cables,in production
+hip-thrust-machine,Hip thrust machine,Hip thrust à la machine,Glutes,Hamstrings,Machine,Beginner,Machines and cables,in production
+reverse-hyperextension,Reverse hyperextension,Reverse hyperextension,"Glutes, Hamstrings",Lower back,Machine,Intermediate,Machines and cables,in production
+45-glute-hyperextension,45° glute hyperextension,Hyperextension à 45° fessiers,Glutes,"Hamstrings, Lower back",Machine,Beginner,Machines and cables,in production
+back-extension,Back extension,Extension lombaire au banc,Lower back,"Glutes, Hamstrings",Machine,Beginner,Machines and cables,in production
+seated-leg-curl,Seated leg curl,Leg curl assis,Hamstrings,,Machine,Beginner,Machines and cables,in production
+hip-adduction-machine,Hip adduction machine,Adduction à la machine,Adductors,,Machine,Beginner,Machines and cables,in production
+standing-calf-raise-machine,Standing calf raise machine,Mollets debout à la machine,Calves,,Machine,Beginner,Machines and cables,in production
+seated-calf-raise-machine,Seated calf raise machine,Mollets assis à la machine,Calves,,Machine,Beginner,Machines and cables,in production
+leg-press-calf-raise,Leg press calf raise,Mollets à la presse,Calves,,Machine,Beginner,Machines and cables,in production
+t-bar-row,T-bar row,Rowing T-bar,"Upper back, Lats","Biceps, Rear delts, Lower back",Machine,Intermediate,Machines and cables,in production
+assisted-pull-up-machine,Assisted pull-up machine,Traction assistée à la machine,Lats,"Biceps, Upper back",Machine,Beginner,Machines and cables,in production
+assisted-dip-machine,Assisted dip machine,Dips assistés à la machine,"Chest, Triceps",Front delts,Machine,Beginner,Machines and cables,in production
+pullover-machine,Pullover machine,Pull-over à la machine,Lats,,Machine,Beginner,Machines and cables,in production
+reverse-pec-deck,Reverse pec deck,Pec-deck inversé,Rear delts,Upper back,Machine,Beginner,Machines and cables,in production
+lateral-raise-machine,Lateral raise machine,Élévation latérale à la machine,Side delts,,Machine,Beginner,Machines and cables,in production
+smith-machine-upright-row,Smith machine upright row,Tirage menton à la Smith,"Side delts, Traps",Biceps,Smith machine,Intermediate,Machines and cables,in production
+smith-machine-shrug,Smith machine shrug,Shrug à la Smith,Traps,Forearms,Smith machine,Beginner,Machines and cables,in production
+biceps-curl-machine,Biceps curl machine,Curl à la machine,Biceps,Brachialis,Machine,Beginner,Machines and cables,in production
+ab-crunch-machine,Ab crunch machine,Crunch à la machine,Abs,,Machine,Beginner,Machines and cables,in production
+torso-rotation-machine,Torso rotation machine,Rotation du buste à la machine,Obliques,,Machine,Beginner,Machines and cables,in production
+captains-chair-leg-raise,Captain's chair leg raise,Relevé de jambes à la chaise romaine,"Abs, Hip flexors",Obliques,Machine,Beginner,Machines and cables,in production
+wide-grip-lat-pulldown,Wide-grip lat pulldown,Tirage vertical prise large,Lats,"Upper back, Biceps",Cable,Beginner,Machines and cables,in production
+seated-cable-row,Seated cable row,Tirage horizontal à la poulie,"Upper back, Lats","Biceps, Rear delts",Cable,Beginner,Machines and cables,in production
+cable-face-pull,Cable face pull,Face pull à la corde,"Rear delts, Upper back","Rotator cuff, Traps",Cable,Beginner,Machines and cables,in production
+cable-y-raise,Cable Y raise,Élévation en Y à la poulie,"Side delts, Traps",Rear delts,Cable,Intermediate,Machines and cables,in production
+cable-front-raise,Cable front raise,Élévation frontale à la poulie,Front delts,Side delts,Cable,Beginner,Machines and cables,in production
+high-to-low-cable-fly,High-to-low cable fly,Écarté à la poulie haute,Chest,Front delts,Cable,Beginner,Machines and cables,in production
+low-to-high-cable-fly,Low-to-high cable fly,Écarté à la poulie basse,"Chest, Front delts",,Cable,Beginner,Machines and cables,in production
+rope-triceps-pushdown,Rope triceps pushdown,Extension triceps à la corde,Triceps,,Cable,Beginner,Machines and cables,in production
+bar-triceps-pushdown,Bar triceps pushdown,"Extension triceps à la barre, poulie",Triceps,,Cable,Beginner,Machines and cables,in production
+cable-preacher-curl,Cable preacher curl,Curl au pupitre à la poulie,Biceps,Brachialis,Cable,Beginner,Machines and cables,in production
+cable-external-rotation,Cable external rotation,Rotation externe à la poulie,Rotator cuff,Rear delts,Cable,Beginner,Machines and cables,in production
+cable-internal-rotation,Cable internal rotation,Rotation interne à la poulie,Rotator cuff,,Cable,Beginner,Machines and cables,in production
+cable-pull-through,Cable pull-through,Pull-through à la poulie,"Glutes, Hamstrings",Lower back,Cable,Beginner,Machines and cables,in production
+cable-glute-kickback,Cable glute kickback,Extension de hanche à la poulie,Glutes,Hamstrings,Cable,Beginner,Machines and cables,in production
+cable-hip-abduction,Cable hip abduction,Abduction à la poulie,Abductors,Glutes,Cable,Beginner,Machines and cables,in production
+cable-hip-adduction,Cable hip adduction,Adduction à la poulie,Adductors,,Cable,Beginner,Machines and cables,in production
+standing-cable-leg-curl,Standing cable leg curl,Leg curl debout à la poulie,Hamstrings,,Cable,Beginner,Machines and cables,in production
+high-to-low-cable-woodchop,High-to-low cable woodchop,Bûcheron haut-bas à la poulie,Obliques,Abs,Cable,Beginner,Machines and cables,in production
+low-to-high-cable-woodchop,Low-to-high cable woodchop,Bûcheron bas-haut à la poulie,Obliques,"Abs, Front delts",Cable,Beginner,Machines and cables,in production
+cable-oblique-crunch,Cable oblique crunch,Crunch oblique à la poulie,Obliques,Abs,Cable,Beginner,Machines and cables,in production
+cable-side-bend,Cable side bend,Flexion latérale à la poulie,Obliques,,Cable,Beginner,Machines and cables,in production
+overhead-press,Overhead press,Développé militaire à la barre,Front delts,"Side delts, Triceps, Abs",Barbell,Intermediate,Barbell and advanced,in production
+push-press,Push press,Push press,Front delts,"Side delts, Triceps, Quads",Barbell,Advanced,Barbell and advanced,in production
+decline-barbell-bench-press,Decline barbell bench press,Développé décliné à la barre,Chest,"Triceps, Front delts",Barbell,Intermediate,Barbell and advanced,in production
+bent-over-barbell-row,Bent-over barbell row,Rowing barre buste penché,"Upper back, Lats","Biceps, Rear delts, Lower back",Barbell,Intermediate,Barbell and advanced,in production
+underhand-barbell-row,Underhand barbell row,Rowing barre prise supination,"Lats, Upper back","Biceps, Lower back",Barbell,Intermediate,Barbell and advanced,in production
+landmine-row,Landmine row,Rowing landmine,"Upper back, Lats","Biceps, Lower back",Landmine,Intermediate,Barbell and advanced,in production
+barbell-upright-row,Barbell upright row,Tirage menton à la barre,"Side delts, Traps",Biceps,Barbell,Intermediate,Barbell and advanced,in production
+barbell-shrug,Barbell shrug,Shrug à la barre,Traps,Forearms,Barbell,Beginner,Barbell and advanced,in production
+barbell-pullover,Barbell pullover,Pull-over à la barre,"Lats, Chest",Triceps,Barbell,Intermediate,Barbell and advanced,in production
+front-squat,Front squat,Squat avant,Quads,"Glutes, Upper back, Abs",Barbell,Advanced,Barbell and advanced,in production
+zercher-squat,Zercher squat,Squat Zercher,"Quads, Glutes","Abs, Upper back, Biceps",Barbell,Advanced,Barbell and advanced,in production
+box-squat,Box squat,Box squat,"Glutes, Quads","Hamstrings, Lower back",Barbell,Intermediate,Barbell and advanced,in production
+landmine-squat,Landmine squat,Squat landmine,"Quads, Glutes",Abs,Landmine,Beginner,Barbell and advanced,in production
+barbell-bulgarian-split-squat,Barbell Bulgarian split squat,Squat bulgare à la barre,"Glutes, Quads","Hamstrings, Adductors",Barbell,Advanced,Barbell and advanced,in production
+barbell-lunge,Barbell lunge,Fente à la barre,"Glutes, Quads","Hamstrings, Adductors",Barbell,Intermediate,Barbell and advanced,in production
+barbell-step-up,Barbell step-up,Montée sur banc à la barre,"Glutes, Quads",Hamstrings,Barbell,Intermediate,Barbell and advanced,in production
+deadlift,Deadlift,Soulevé de terre,"Glutes, Hamstrings, Lower back","Quads, Traps, Forearms",Barbell,Advanced,Barbell and advanced,in production
+sumo-deadlift,Sumo deadlift,Soulevé de terre sumo,"Glutes, Adductors","Quads, Hamstrings, Lower back",Barbell,Advanced,Barbell and advanced,in production
+stiff-leg-deadlift,Stiff-leg deadlift,Soulevé de terre jambes tendues,Hamstrings,"Glutes, Lower back",Barbell,Intermediate,Barbell and advanced,in production
+rack-pull,Rack pull,Rack pull,"Lower back, Glutes, Traps","Hamstrings, Forearms",Barbell,Intermediate,Barbell and advanced,in production
+barbell-good-morning,Barbell good morning,Good morning à la barre,"Hamstrings, Lower back",Glutes,Barbell,Advanced,Barbell and advanced,in production
+barbell-hip-thrust,Barbell hip thrust,Hip thrust à la barre,Glutes,Hamstrings,Barbell,Intermediate,Barbell and advanced,in production
+barbell-calf-raise,Barbell calf raise,Mollets debout à la barre,Calves,,Barbell,Beginner,Barbell and advanced,in production
+barbell-curl,Barbell curl,Curl à la barre,Biceps,"Brachialis, Forearms",Barbell,Beginner,Barbell and advanced,in production
+ez-bar-preacher-curl,EZ-bar preacher curl,Curl au pupitre barre EZ,Biceps,Brachialis,EZ bar,Beginner,Barbell and advanced,in production
+barbell-reverse-curl,Barbell reverse curl,Curl inversé à la barre,"Brachialis, Forearms",Biceps,Barbell,Beginner,Barbell and advanced,in production
+skull-crusher,Skull crusher,Barre front,Triceps,,EZ bar,Intermediate,Barbell and advanced,in production
+chin-up,Chin-up,Traction supination,"Lats, Biceps",Upper back,Pull-up bar,Intermediate,Barbell and advanced,in production
+neutral-grip-pull-up,Neutral-grip pull-up,Traction prise neutre,Lats,"Brachialis, Upper back",Pull-up bar,Intermediate,Barbell and advanced,in production
+weighted-pull-up,Weighted pull-up,Traction lestée,Lats,"Biceps, Upper back",Pull-up bar,Advanced,Barbell and advanced,in production
+inverted-row,Inverted row,Tirage australien,"Upper back, Lats","Biceps, Rear delts",Barbell,Beginner,Barbell and advanced,in production
+muscle-up,Muscle-up,Muscle-up,"Lats, Chest","Triceps, Upper back",Pull-up bar,Advanced,Barbell and advanced,in production
+parallel-bar-dip,Parallel bar dip,Dips aux barres parallèles,"Chest, Triceps",Front delts,Dip bars,Intermediate,Barbell and advanced,in production
+pike-push-up,Pike push-up,Pompe piquée,Front delts,"Triceps, Side delts",Bodyweight,Intermediate,Barbell and advanced,in production
+archer-push-up,Archer push-up,Pompe archer,Chest,"Triceps, Front delts, Abs",Bodyweight,Advanced,Barbell and advanced,in production
+wall-handstand-push-up,Wall handstand push-up,Pompe en équilibre contre un mur,Front delts,"Triceps, Side delts",Bodyweight,Advanced,Barbell and advanced,in production
+clap-push-up,Clap push-up,Pompe claquée,Chest,"Triceps, Front delts",Bodyweight,Advanced,Barbell and advanced,in production
+suspension-fly,Suspension fly,Écarté en suspension,Chest,"Front delts, Abs",Suspension trainer,Advanced,Barbell and advanced,in production
+suspension-curl,Suspension curl,Curl en suspension,Biceps,"Brachialis, Abs",Suspension trainer,Intermediate,Barbell and advanced,in production
+suspension-row,Suspension row,Rowing en suspension,"Upper back, Lats","Biceps, Rear delts",Suspension trainer,Beginner,Barbell and advanced,in production
+pistol-squat,Pistol squat,Pistol squat,"Quads, Glutes","Adductors, Hip flexors",Bodyweight,Advanced,Barbell and advanced,in production
+jump-squat,Jump squat,Squat sauté,"Quads, Glutes",Calves,Bodyweight,Intermediate,Barbell and advanced,in production
+cossack-squat,Cossack squat,Squat cosaque,"Adductors, Glutes",Quads,Bodyweight,Intermediate,Barbell and advanced,in production
+single-leg-hip-thrust,Single-leg hip thrust,Hip thrust à une jambe,Glutes,Hamstrings,Bodyweight,Intermediate,Barbell and advanced,in production
+ab-wheel-rollout,Ab wheel rollout,Roulette abdominale,Abs,"Lats, Obliques",Ab wheel,Advanced,Barbell and advanced,in production
+hanging-knee-raise,Hanging knee raise,Relevé de genoux suspendu,"Abs, Hip flexors",Forearms,Pull-up bar,Beginner,Barbell and advanced,in production
+hanging-windshield-wiper,Hanging windshield wiper,Essuie-glaces suspendu,"Obliques, Abs","Lats, Hip flexors",Pull-up bar,Advanced,Barbell and advanced,in production
+decline-crunch,Decline crunch,Crunch décliné,Abs,Hip flexors,Bench,Beginner,Barbell and advanced,in production
+dead-bug,Dead bug,Dead bug,Abs,"Obliques, Hip flexors",Bodyweight,Beginner,Barbell and advanced,in production
+side-plank-rotation,Side plank rotation,Planche latérale avec rotation,Obliques,"Abs, Side delts",Bodyweight,Intermediate,Barbell and advanced,in production

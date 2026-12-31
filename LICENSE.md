@@ -1,10 +1,14 @@
-# License for the five free exercises
+# License
 
 Copyright IE DIGITAL (contact@iedigital.fr).
 
+## Images and animations
+
+The 100 images in `images-300/` and the animations of the five free exercises, in `mp4-480/` and `webp-380/`.
+
 **You can**, free of charge, worldwide and with no time limit:
 
-- use these five exercises in your own apps, websites, programs and videos, free or paid;
+- use these files in your own apps, websites, programs and videos, free or paid;
 - resize, crop, recolor or convert them;
 - leave out any credit;
 - fork this repository.
@@ -15,6 +19,12 @@ Copyright IE DIGITAL (contact@iedigital.fr).
 - turn them into another pack, template, image bank or API;
 - use them to train an artificial intelligence model;
 - claim to be their author.
+
+## Data
+
+The files in `data/` and `musclip.json` are under the MIT License: use, copy, change, publish and sell them, as long as this copyright notice stays with the data. They come as is, without warranty of any kind.
+
+## Code
 
 The code in `examples/` is free to use, copy and change, with no condition.
 

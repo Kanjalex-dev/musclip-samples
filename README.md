@@ -1,6 +1,45 @@
-# Exercise animations for fitness apps: 5 free samples
+# 250 strength exercises: open dataset, images and free looping animations
 
-Five strength exercises as light, looping animations. Each one comes with a male and a female model in the same framing, and the working muscles in red.
+A clean exercise list for your workout app, in JSON and CSV. Free to use, paid apps included.
+
+- **250 exercises**: name in English and French, primary and secondary muscles, equipment, level
+- **100 images**: 50 exercises, each with a male and a female model in the same framing, working muscles in red (WebP, 300 px)
+- **5 exercises as looping animations**: MP4 and animated WebP, male and female
+
+| Dumbbell bench press | Leg press | Cable lateral raise | Pendlay row | Smith hip thrust | Kneeling cable crunch |
+|---|---|---|---|---|---|
+| ![dumbbell-bench-press](images-300/dumbbell-bench-press-female.webp) | ![leg-press](images-300/leg-press-male.webp) | ![cable-lateral-raise](images-300/cable-lateral-raise-female.webp) | ![pendlay-row](images-300/pendlay-row-male.webp) | ![smith-hip-thrust](images-300/smith-hip-thrust-female.webp) | ![kneeling-cable-crunch](images-300/kneeling-cable-crunch-male.webp) |
+
+## The dataset
+
+[`data/exercises.json`](data/exercises.json) · [`data/exercises.csv`](data/exercises.csv)
+
+```json
+{
+  "id": "dumbbell-bench-press",
+  "name_en": "Dumbbell bench press",
+  "name_fr": "Développé couché haltères",
+  "primary_muscles": ["Chest"],
+  "secondary_muscles": ["Front delts", "Triceps"],
+  "equipment": "Dumbbells",
+  "level": "Beginner",
+  "category": "Essential",
+  "images": { "male": "images-300/dumbbell-bench-press-male.webp", "female": "images-300/dumbbell-bench-press-female.webp" }
+}
+```
+
+```js
+const list = await fetch('https://raw.githubusercontent.com/Kanjalex-dev/musclip-samples/main/data/exercises.json').then(r => r.json());
+const home = list.filter(e => ['Bodyweight', 'Resistance band'].includes(e.equipment));
+```
+
+For a real app, copy the file into your project instead of loading it from GitHub.
+
+Five categories of 50: Essential, Home, Dumbbells, Machines and cables, Barbell and advanced. The 50 Essential exercises have images today. The other 200 have no image yet, and their `images` field is empty.
+
+Muscles and levels are a practical guide written for app filters, not medical or coaching advice. Spotted a mistake? Open an issue.
+
+## The free animations
 
 | Barbell squat | Bench press | Pull-up | Romanian deadlift | Reverse lunge |
 |---|---|---|---|---|
@@ -9,7 +48,7 @@ Five strength exercises as light, looping animations. Each one comes with a male
 - **MP4, 480 px**: 45 to 120 KB per loop
 - **Animated WebP, 380 px**: for places where a video tag is not allowed
 - 2.8-second loop, 24 frames per second, no sound, white background
-- `musclip.json` lists every exercise: name in English and French, muscle, file paths
+- `musclip.json` lists the five animated exercises: name in English and French, muscle, file paths
 
 ## Web
 
@@ -46,7 +85,7 @@ Paste [this prompt](AI-PROMPT.md) into your assistant: it reads the JSON file an
 
 ## License
 
-Ship these five exercises in your own apps and websites, free or paid. Do not resell the files or turn them into another pack. [Full text](LICENSE.md)
+**Data** (`data/`): MIT. **Images and animations**: ship them in your own apps and websites, free or paid, but do not resell the files or turn them into another pack. **Code**: free to use. [Full text](LICENSE.md)
 
 ## The full pack
 
