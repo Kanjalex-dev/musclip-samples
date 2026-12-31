@@ -1,9 +1,9 @@
-# 250 strength exercises: open dataset, images and free looping animations
+# Open dataset of 250 strength exercises, with images for 50 and 5 free animations
 
 A clean exercise list for your workout app, in JSON and CSV. Free to use, paid apps included.
 
-- **250 exercises**: name in English and French, primary and secondary muscles, equipment, level
-- **100 images**: 50 exercises, each with a male and a female model in the same framing, working muscles in red (WebP, 300 px)
+- **250 exercises as data**: name in English and French, primary and secondary muscles, equipment, level
+- **Images for 50 of them**: each with a male and a female model in the same framing, working muscles in red (WebP, 300 px)
 - **5 exercises as looping animations**: MP4 and animated WebP, male and female
 
 | Dumbbell bench press | Leg press | Cable lateral raise | Pendlay row | Smith hip thrust | Kneeling cable crunch |
@@ -35,7 +35,7 @@ const home = list.filter(e => ['Bodyweight', 'Resistance band'].includes(e.equip
 
 For a real app, copy the file into your project instead of loading it from GitHub.
 
-Five categories of 50: Essential, Home, Dumbbells, Machines and cables, Barbell and advanced. The 50 Essential exercises have images today. The other 200 have no image yet, and their `images` field is empty.
+Five categories of 50: Essential, Home, Dumbbells, Machines and cables, Barbell and advanced. The 50 Essential exercises have images today. The other 200 are data only for now: no image, and an empty `images` field. The `animation` field says what exists: `available`, `in production` or `planned`.
 
 Muscles and levels are a practical guide written for app filters, not medical or coaching advice. Spotted a mistake? Open an issue.
 
