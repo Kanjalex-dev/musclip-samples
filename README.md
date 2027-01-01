@@ -1,14 +1,18 @@
-# Open dataset of 250 strength exercises, with images for 50 and 5 free animations
+# Open dataset of 250 strength exercises, with images for 100 and 5 free animations
 
 A clean exercise list for your workout app, in JSON and CSV. Free to use, paid apps included.
 
 - **250 exercises as data**: name in English and French, primary and secondary muscles, equipment, level
-- **Images for 50 of them**: each with a male and a female model in the same framing, working muscles in red (WebP, 300 px)
+- **Images for 100 of them**: each with a male and a female model in the same framing, working muscles in red (WebP, 300 px)
 - **5 exercises as looping animations**: MP4 and animated WebP, male and female
 
 | Dumbbell bench press | Leg press | Cable lateral raise | Pendlay row | Smith hip thrust | Kneeling cable crunch |
 |---|---|---|---|---|---|
 | ![dumbbell-bench-press](images-300/dumbbell-bench-press-female.webp) | ![leg-press](images-300/leg-press-male.webp) | ![cable-lateral-raise](images-300/cable-lateral-raise-female.webp) | ![pendlay-row](images-300/pendlay-row-male.webp) | ![smith-hip-thrust](images-300/smith-hip-thrust-female.webp) | ![kneeling-cable-crunch](images-300/kneeling-cable-crunch-male.webp) |
+
+| Push-up | Band pull-apart | Bench dip | Mountain climber | Banded Pallof press | Bodyweight squat |
+|---|---|---|---|---|---|
+| ![push-up](images-300/push-up-male.webp) | ![band-pull-apart](images-300/band-pull-apart-female.webp) | ![bench-dip](images-300/bench-dip-male.webp) | ![mountain-climber](images-300/mountain-climber-female.webp) | ![banded-pallof-press](images-300/banded-pallof-press-male.webp) | ![bodyweight-squat](images-300/bodyweight-squat-female.webp) |
 
 ## The dataset
 
@@ -35,14 +39,14 @@ const home = list.filter(e => ['Bodyweight', 'Resistance band'].includes(e.equip
 
 For a real app, copy the file into your project instead of loading it from GitHub.
 
-Five categories of 50: Essential, Home, Dumbbells, Machines and cables, Barbell and advanced. The 50 Essential exercises have images today. The other 200 are data only for now: no image, and an empty `images` field. The `animation` field says what exists: `available`, `in production` or `planned`.
+Five categories of 50: Essential, Home, Dumbbells, Machines and cables, Barbell and advanced. The 100 Essential and Home exercises have images today. The other 150 are data only for now: no image, and an empty `images` field. The `animation` field says what exists: `available` or `planned`.
 
-### What is coming
+### The five packs
 
 | Pack of 50 | Animations |
 |---|---|
-| Essential | Available |
-| Home | Next, almost ready |
+| Essential | [Available](https://musclip.iedigital.fr/pack.html?ref=github) |
+| Home | [Available](https://musclip.iedigital.fr/home-pack.html?ref=github) |
 | Dumbbells | By the end of February 2027 |
 | Machines and cables | By the end of February 2027 |
 | Barbell and advanced | By the end of February 2027 |
@@ -109,9 +113,9 @@ Paste [this prompt](AI-PROMPT.md) into your assistant: it reads the JSON file an
 
 **Data** (`data/`): MIT. **Images and animations**: ship them in your own apps and websites, free or paid, but do not resell the files or turn them into another pack. **Code**: free to use. [Full text](LICENSE.md)
 
-## The full pack
+## The full packs
 
-50 exercises, male and female, up to 1080 px, with the same JSON file. One payment of €39, commercial license included: [musclip.iedigital.fr](https://musclip.iedigital.fr/pack.html?ref=github)
+50 exercises each, male and female, up to 1080 px, with the same kind of JSON file. €39 per pack, paid once, commercial license included: [Essential, for the gym](https://musclip.iedigital.fr/pack.html?ref=github) and [Home, bodyweight and bands](https://musclip.iedigital.fr/home-pack.html?ref=github)
 
 ## How they are made
 
